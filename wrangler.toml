@@ -1,4 +1,4 @@
-name = "papra-email-proxy"
+name = "email-proxy"
 main = "src/index.ts"
 compatibility_date = "2025-01-22"
 
